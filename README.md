@@ -174,6 +174,16 @@ If we click on SHOP ECO(button)
 <img width="1361" height="592" alt="image" src="https://github.com/user-attachments/assets/1ed49a0a-9dfe-481e-aa5c-706b9900df44" />
 
 
+##ADMIN PANEL
+
+THE USERS WHO SUBMITTED THEIR DATA CAN BE VIEWED HERE
+
+
+<img width="1365" height="608" alt="image" src="https://github.com/user-attachments/assets/e6a76fd6-31a9-42b4-998c-bfeab7f18687" />
+
+
+
+
 ## Live Demo
 
 No public live demo is bundled with this repository. After installation, run the site locally or deploy it to any WordPress-compatible PHP/MySQL host.
